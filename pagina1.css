@@ -63,9 +63,8 @@ body {
     margin: 0;
     line height: 1;
 }
-.row {
+.bloque-contenido {
     display: flex; !important
-    
     height: 80%;
 }
 

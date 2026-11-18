@@ -1,0 +1,27 @@
+.arriba {
+    height: 100px;
+    border-bottom: 1px solid #e5e5e5;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+}
+.links-arriba  {
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #000000;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #bdbdbd;
+    text-transform: uppercase;
+    margin-left: 40px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    position: relative;
+    padding: 10px 0;
+    font-weight: 500;
+
+.
