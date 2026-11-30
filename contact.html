@@ -15,16 +15,18 @@
         <a href="index.html" class="links-arriba">Digital Project</a>
         <div class="nav-links">
             <a href="index.html" class="active">Inicio</a>
-            <a href="new.html" target="_blank">Projectos</a>
+            <a href="news.html" target="_blank">Projectos</a>
             <a href="new.html" target="_blank">Detalles</a>
             <a href="contact.html" target="_blank">Contacto</a>
         </div>
     </nav>
+
     <div class="container">
         <div class="texto">
             <h1 class="titulo-claro">Contact</h1>
             <h1 class="titulo-oscuro">Information</h1>
         </div>
+
         <div class="info">
             <div class="caja-texto">
                 <h4>Company Name</h4>
@@ -33,91 +35,104 @@
                     <h5>512.333.2222 </h5>
                 </div>
                 <p>sampleemail@gmail.com</p>
-            <button type="button" class="btn btn-dark">CONTACT US</button>
+                <button type="button" class="btn btn-dark">CONTACT US</button>
             </div>
+
             <div>
-                <img src="img/image 14.png" alt="maps">
-            </div>
-       </div>
-
-
-        <footer-->
-            <footer class="pie">
-                <div class="container">
-                    <div class="row">
-
-                        <!-- Columna 1: Logo -->
-                        <div class="col">
-                            <img src="img/img4.png" alt="logo">
-                        </div>
-
-                        <!-- Columna 2: Information -->
-                        <div class="col">
-                            <h6>Information</h6>
-                            <p><a href="index.html" class="link-light">Main</a></p>
-                            <p><a href="news.html" class="link-light">Gallery</a></p>
-                            <p><a href="new.html" class="link-light">Project</a></p>
-                            <p><a href="contact.html" class="link-light">Contacts</a></p>
-                        </div>
-
-                        <!-- Columna 3: Contacts  -->
-                        <div class="col">
-                            <h6>Contacts</h6>
-
-                            <!-- Bloque de icono + dirección -->
-                            <div class="imagen-ubi">
-                                <img src="img/img5.png" alt="ubicación" class="ubicacion">
-                                <div class="texto-direcion">
-                                    <p>1234 Sample Street <br> Austin Texas 78681</p>
-                                </div>
-                            </div>
-
-                            <p>512.333.2222</p>
-                            <p>sampleemail@gmail.com</p>
-                        </div>
-
-                        <!-- Columna 4: Social Media -->
-                        <div class="col">
-                            <h6>Social Media</h6>
-                            <a href="https://www.instagram.com/" class="link-light">Instagram</a>
-                        </div>
-
+                <form action="#" method="get">
+                    <div class="input-group mb-2">
+                        <span class="input-group-text">First and last name</span>
+                        <input type="text" aria-label="First name" class="form-control" required>
+                        <input type="text" aria-label="Last name" class="form-control" required>
                     </div>
+                    <div class="input-group flex-nowrap mb-2">
+                        <span class="input-group-text" id="addon-wrapping">@</span>
+                        <input type="email" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="addon-wrapping" required>
+                    </div>
+                    <div class="form-floating mb-2">
+                        <textarea class="form-control" placeholder="Asunto" id="floatingTextarea" required></textarea>
+                        <label for="floatingTextarea">Asunto</label>
+                    </div>
+                    <div class="form-floating mb-2">
+                        <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" required></textarea>
+                        <label for="floatingTextarea2">Mensaje</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" id="consentiment" required>
+                        <label class="form-check-label" for="consentiment">
+                            Accepto la política de privacitat i les cookies.
+                        </label>
+                    </div>
+                    <div>
+                        <button type="submit" class="btn btn-dark  px-5  text-uppercase" style="letter-spacing: 3px; background-color: #333333; border: none;">
+                            ENVIAR
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d24590.12623205695!2d2.686976!3d39.6099584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sca!2ses!4v1796032959743!5m2!1sca!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+    </div>
+    <nav aria-label="Page navigation example">
+  <ul class="pagination">
+    <li class="page-item">
+      <a class="page-link" href="#" aria-label="Previous">
+        <span aria-hidden="true"></span>
+      </a>
+    </li>
+    <li class="page-item"><a class="page-link" href="index.html">1</a></li>
+    <li class="page-item"><a class="page-link" href="new.html">2</a></li>
+    <li class="page-item"><a class="page-link" href="contact.html">3</a></li>
+    <li class="page-item">
+      <a class="page-link" href="#" aria-label="Next">
+        <span aria-hidden="true"></span>
+      </a>
+    </li>
+  </ul>
+</nav>
+
+    <footer class="pie">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <img src="img/img4.png" alt="logo">
                 </div>
-            </footer>
 
+                <div class="col">
+                    <h6>Information</h6>
+                    <p><a href="index.html" class="link-light">Main</a></p>
+                    <p><a href="news.html" class="link-light">Gallery</a></p>
+                    <p><a href="new.html" class="link-light">Project</a></p>
+                    <p><a href="contact.html" class="link-light">Contacts</a></p>
+                </div>
 
-            <script src="https://jsdelivr.net"
-                integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-                crossorigin="anonymous"></script>
+                <div class="col">
+                    <h6>Contacts</h6>
+                    <div class="imagen-ubi">
+                        <img src="img/img5.png" alt="ubicación" class="ubicacion">
+                        <div class="texto-direcion">
+                            <p>1234 Sample Street <br> Austin Texas 78681</p>
+                        </div>
+                    </div>
+                    <p>512.333.2222</p>
+                    <p>sampleemail@gmail.com</p>
+                </div>
+
+                <div class="col">
+                    <h6>Social Media</h6>
+                    <a href="https://www.instagram.com/" class="link-light">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://jsdelivr.net"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
 
 </body>
 
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<script src="https://jsdelivr.net" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-    crossorigin="anonymous"></script>
-</body>
